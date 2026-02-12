@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USA News - Global Insight</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#0F172A',
+                            red: '#DC2626',
+                            light: '#F8FAFC',
+                            gold: '#D4AF37'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'],
+                        display: ['Playfair Display', 'serif']
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-out forwards',
+                        'slide-up': 'slideUp 0.5s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Playfair+Display:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8FAFC;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+
+<body class="text-slate-800 antialiased">
+    <!-- Navbar (Simplified duplication) -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <a href="index.html" class="flex-shrink-0 flex items-center group">
+                        <span
+                            class="text-3xl font-black font-display tracking-tight text-brand-blue group-hover:text-brand-red transition-colors">GLOBAL</span>
+                        <span class="text-3xl font-light font-display tracking-tight text-slate-500">INSIGHT</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html"
+                        class="text-slate-600 hover:text-brand-blue font-semibold text-sm uppercase tracking-wide">Home</a>
+                    <a href="usa.html"
+                        class="text-brand-red font-bold text-sm uppercase tracking-wide border-b-2 border-brand-red">USA</a>
+                    <a href="uk.html"
+                        class="text-slate-600 hover:text-brand-blue font-semibold text-sm uppercase tracking-wide hover:border-b-2 hover:border-brand-blue transition-all">UK</a>
+                    <a href="world.html"
+                        class="text-slate-600 hover:text-brand-blue font-semibold text-sm uppercase tracking-wide hover:border-b-2 hover:border-brand-blue transition-all">World</a>
+                    <a href="tech.html"
+                        class="text-slate-600 hover:text-brand-blue font-semibold text-sm uppercase tracking-wide hover:border-b-2 hover:border-brand-blue transition-all">Tech</a>
+                </div>
+                <div class="flex items-center md:hidden">
+                    <button id="mobile-menu-btn" class="text-slate-500 hover:text-slate-700">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="md:hidden hidden bg-white border-t border-slate-100" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:text-brand-blue hover:bg-slate-50">Home</a>
+                <a href="usa.html"
+                    class="block px-3 py-2 rounded-md text-base font-bold text-brand-red bg-red-50">USA</a>
+                <a href="uk.html"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:text-brand-blue hover:bg-slate-50">UK</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <h1 class="text-5xl font-black text-slate-900 mb-8 border-b-4 border-brand-red pb-4 inline-block">USA News</h1>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Main Column -->
+            <div class="lg:col-span-2 space-y-8 animate-fade-in">
+                <!-- Large Post -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1540910419868-47a1242c28c8?q=80&w=1000&auto=format&fit=crop"
+                        class="w-full h-80 object-cover">
+                    <div class="p-8">
+                        <span
+                            class="text-brand-blue font-bold text-sm uppercase tracking-wider mb-2 block">Politics</span>
+                        <h2
+                            class="text-3xl font-bold text-slate-900 mb-4 font-display hover:text-brand-red cursor-pointer transition-colors">
+                            Congress Announces New Educational Reforms for 2026</h2>
+                        <p class="text-slate-600 mb-4 font-serif text-lg">A sweeping set of changes aimed at modernizing
+                            the curriculum and funding structure for public schools passed late last night...</p>
+                        <a href="#" class="text-brand-red font-bold hover:underline">Read Full Story &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- List of articles -->
+                <div
+                    class="bg-white rounded-xl shadow p-6 flex flex-col md:flex-row gap-6 hover:shadow-lg transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?q=80&w=400&auto=format&fit=crop"
+                        class="w-full md:w-48 h-32 object-cover rounded-md">
+                    <div>
+                        <span class="text-xs font-bold text-slate-400 uppercase">New York</span>
+                        <h3
+                            class="text-xl font-bold text-slate-800 mb-2 font-display hover:text-brand-red cursor-pointer">
+                            NYC Launches Green City Initiative</h3>
+                        <p class="text-slate-600 text-sm line-clamp-2">New parks and bike lanes to cover 30% of
+                            Manhattan by 2030, according to the Mayor's office.</p>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-white rounded-xl shadow p-6 flex flex-col md:flex-row gap-6 hover:shadow-lg transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1606857521015-7f9fcf423740?q=80&w=400&auto=format&fit=crop"
+                        class="w-full md:w-48 h-32 object-cover rounded-md">
+                    <div>
+                        <span class="text-xs font-bold text-slate-400 uppercase">Technology</span>
+                        <h3
+                            class="text-xl font-bold text-slate-800 mb-2 font-display hover:text-brand-red cursor-pointer">
+                            Silicon Valley's Newest Unicorn is a Biology Startup</h3>
+                        <p class="text-slate-600 text-sm line-clamp-2">BioTech continues to dominate venture capital
+                            interest as traditional SaaS slows down.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <div class="lg:col-span-1 space-y-8 animate-slide-up">
+                <div class="bg-slate-50 p-6 rounded-xl border border-slate-200">
+                    <h3 class="font-bold text-xl mb-4 font-display">Popular in USA</h3>
+                    <ul class="space-y-4">
+                        <li class="border-b border-slate-200 pb-2">
+                            <a href="#" class="block group">
+                                <span class="text-xs text-brand-red font-bold">1. Economy</span>
+                                <h4 class="font-bold text-slate-800 group-hover:text-brand-blue">Inflation Rates Drop to
+                                    Historic Lows</h4>
+                            </a>
+                        </li>
+                        <li class="border-b border-slate-200 pb-2">
+                            <a href="#" class="block group">
+                                <span class="text-xs text-brand-red font-bold">2. Sports</span>
+                                <h4 class="font-bold text-slate-800 group-hover:text-brand-blue">Super Bowl LXI
+                                    Preparations Begin</h4>
+                            </a>
+                        </li>
+                        <li class="border-b border-slate-200 pb-2">
+                            <a href="#" class="block group">
+                                <span class="text-xs text-brand-red font-bold">3. Entertainment</span>
+                                <h4 class="font-bold text-slate-800 group-hover:text-brand-blue">Hollywood Awards Season
+                                    Kicks Off</h4>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-brand-blue text-white p-6 rounded-xl">
+                    <h3 class="font-bold text-xl mb-2 font-display">US Market Watch</h3>
+                    <div class="space-y-3 mt-4">
+                        <div class="flex justify-between items-center bg-white/10 p-2 rounded">
+                            <span>S&P 500</span>
+                            <span class="text-green-400 font-bold">+1.2%</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/10 p-2 rounded">
+                            <span>NASDAQ</span>
+                            <span class="text-green-400 font-bold">+0.8%</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/10 p-2 rounded">
+                            <span>DOW</span>
+                            <span class="text-red-400 font-bold">-0.1%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-slate-900 text-white py-8 mt-12 text-center text-sm">
+        <p>&copy; 2026 Global Insight News. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

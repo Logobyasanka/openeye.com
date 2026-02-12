@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech News - Global Insight</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#0F172A',
+                            red: '#10B981', // Emerald green for tech
+                            light: '#F8FAFC',
+                            dark: '#111827' // Slate 900
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['Fira Code', 'monospace'],
+                        display: ['Playfair Display', 'serif']
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&family=Playfair+Display:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0F172A;
+            color: #fff;
+        }
+
+        /* Dark mode base */
+    </style>
+</head>
+
+<body class="antialiased">
+    <!-- Navbar (Dark Theme) -->
+    <nav class="bg-slate-900 border-b border-slate-800 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <a href="index.html" class="flex-shrink-0 flex items-center group">
+                        <span
+                            class="text-3xl font-black font-display tracking-tight text-white group-hover:text-brand-red transition-colors">GLOBAL</span>
+                        <span class="text-3xl font-light font-display tracking-tight text-slate-500">INSIGHT</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html"
+                        class="text-slate-400 hover:text-white font-semibold text-sm uppercase tracking-wide transition-colors">Home</a>
+                    <a href="usa.html"
+                        class="text-slate-400 hover:text-white font-semibold text-sm uppercase tracking-wide transition-colors">USA</a>
+                    <a href="uk.html"
+                        class="text-slate-400 hover:text-white font-semibold text-sm uppercase tracking-wide transition-colors">UK</a>
+                    <a href="world.html"
+                        class="text-slate-400 hover:text-white font-semibold text-sm uppercase tracking-wide transition-colors">World</a>
+                    <a href="tech.html"
+                        class="text-brand-red font-bold text-sm uppercase tracking-wide border-b-2 border-brand-red">Tech</a>
+                </div>
+                <div class="flex items-center md:hidden">
+                    <button id="mobile-menu-btn" class="text-slate-400 hover:text-white">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="md:hidden hidden bg-slate-900 border-t border-slate-800" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-slate-400 hover:text-white hover:bg-slate-800">Home</a>
+                <a href="usa.html"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-slate-400 hover:text-white hover:bg-slate-800">USA</a>
+                <a href="uk.html"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-slate-400 hover:text-white hover:bg-slate-800">UK</a>
+                <a href="tech.html"
+                    class="block px-3 py-2 rounded-md text-base font-bold text-brand-red bg-slate-800">Tech</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="text-center mb-16 animate-fade-in">
+            <span class="text-brand-red font-mono text-sm tracking-widest mb-2 block">> SYSTEM.READY</span>
+            <h1 class="text-5xl md:text-7xl font-black text-white mb-4 tracking-tighter">FUTURE <span
+                    class="text-transparent bg-clip-text bg-gradient-to-r from-brand-red to-blue-500">TECH</span></h1>
+            <p class="text-slate-400 max-w-2xl mx-auto text-xl">Exploring the digital frontier. AI, Crypto, Space, and
+                consumer electronics.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Article 1 -->
+            <article
+                class="bg-slate-800 rounded-2xl overflow-hidden hover:ring-2 hover:ring-brand-red transition-all duration-300 group cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=1000&auto=format&fit=crop"
+                    class="w-full h-56 object-cover opacity-80 group-hover:opacity-100 transition-opacity">
+                <div class="p-6">
+                    <div class="flex items-center space-x-2 mb-3">
+                        <span class="bg-blue-600 text-xs font-bold px-2 py-1 rounded text-white">AI</span>
+                        <span class="text-slate-500 text-xs">4 min read</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-3 group-hover:text-brand-red transition-colors">
+                        Generative AI: The Next Phase</h3>
+                    <p class="text-slate-400 text-sm mb-4">How large language models are evolving to understand physical
+                        world physics.</p>
+                </div>
+            </article>
+
+            <!-- Article 2 -->
+            <article
+                class="bg-slate-800 rounded-2xl overflow-hidden hover:ring-2 hover:ring-brand-red transition-all duration-300 group cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1000&auto=format&fit=crop"
+                    class="w-full h-56 object-cover opacity-80 group-hover:opacity-100 transition-opacity">
+                <div class="p-6">
+                    <div class="flex items-center space-x-2 mb-3">
+                        <span class="bg-purple-600 text-xs font-bold px-2 py-1 rounded text-white">Cybersecurity</span>
+                        <span class="text-slate-500 text-xs">6 min read</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-3 group-hover:text-brand-red transition-colors">Zero
+                        Trust Architecture</h3>
+                    <p class="text-slate-400 text-sm mb-4">Why traditional firewalls are obsolete in a cloud-native
+                        world.</p>
+                </div>
+            </article>
+
+            <!-- Article 3 -->
+            <article
+                class="bg-slate-800 rounded-2xl overflow-hidden hover:ring-2 hover:ring-brand-red transition-all duration-300 group cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca4?q=80&w=1000&auto=format&fit=crop"
+                    class="w-full h-56 object-cover opacity-80 group-hover:opacity-100 transition-opacity">
+                <div class="p-6">
+                    <div class="flex items-center space-x-2 mb-3">
+                        <span class="bg-yellow-600 text-xs font-bold px-2 py-1 rounded text-white">Hardware</span>
+                        <span class="text-slate-500 text-xs">3 min read</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-3 group-hover:text-brand-red transition-colors">Apple's
+                        New Reality</h3>
+                    <p class="text-slate-400 text-sm mb-4">First look at the latest Vision products and what they mean
+                        for AR.</p>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer class="bg-black text-slate-500 py-12 text-center border-t border-slate-800">
+        <p class="font-mono text-sm">DESIGNED FOR THE FUTURE &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
